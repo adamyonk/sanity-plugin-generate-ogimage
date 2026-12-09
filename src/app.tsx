@@ -2,7 +2,7 @@ import {Box, Portal, ThemeProvider, studioTheme, useGlobalKeyDown, usePrefersDar
 import {SanityDocument, EditorLayout, DialogLabels} from './types'
 import Editor from './Editor'
 import React, {useCallback} from 'react'
-import isHotkey from 'is-hotkey'
+import {isHotkey} from 'is-hotkey'
 import defaultLayout from './defaultLayout'
 import { useFormValue } from 'sanity'
 
