@@ -1,6 +1,6 @@
 # Sanity Plugin: Generate OG Image
 
-> This is a **Sanity Studio v3** plugin for generating OG images.
+> This is a **Sanity Studio v6 and v7** plugin for generating OG images.
 
 Based on [sanity-plugin-asset-source-ogimage](https://www.npmjs.com/package/sanity-plugin-asset-source-ogimage) for Sanity Studio v2
 
@@ -14,7 +14,7 @@ This Sanity plugin provides a tool to generate Open Graph (OG) images for your S
 
 ## Installation
 
-🚨 You need `@sanity 3.5.0` or greater and `react 18.0.0` or greater
+🚨 You need `sanity 6.27.0` or greater (or `sanity 7`) and `react 19.2.2` or greater
 
 ```sh
 npm install @catherineriver/sanity-plugin-generate-ogimage
